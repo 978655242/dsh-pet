@@ -1,0 +1,12 @@
+# Desktop pet bundle layer. A single dual-face row:
+#   - host half (main: lib/index.js) folds harness agent activity into the
+#     petStatus Remote;
+#   - client half (dsh.client -> ./client) renders the CSS kitten in the
+#     shell overlay and mounts its own petStatus Remote.
+#
+# Self-referential on purpose: this package IS the plugin it inserts, so a
+# third-party install needs no change to any in-box package.
+
+- insert:
+    - id: pet
+      name: '@978655242/dsh-pet'
